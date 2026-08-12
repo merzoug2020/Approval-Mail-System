@@ -1,0 +1,30 @@
+# Delphi compiled files
+*.dcu
+*.dcu32
+*.dcp
+*.obj
+*.hpp
+*.o
+*.~*
+*.ddp
+*.map
+*.rsm
+
+# Delphi temporary files
+__history/
+__recovery/
+*.local
+*.identcache
+*.stat
+
+# Build output
+Win32/Debug/
+Win32/Release/
+Win64/Debug/
+Win64/Release/
+
+# IDE files
+*.dsk
+
+# Backup files
+*.bak
